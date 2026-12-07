@@ -174,11 +174,12 @@ lab10_php_oop/
 ├── .htaccess
 └── README.md
 
-## I. Kesimpulan
 
-Berdasarkan Praktikum 10 yang telah dilakukan, dapat dipahami bahwa PHP OOP membantu mengelola program menggunakan class dan object. Selain itu, konsep modularisasi membuat susunan file lebih teratur dan mempermudah pengembangan aplikasi.
+## Kesimpulan
 
-Melalui praktikum ini, berhasil dibuat aplikasi pengelolaan data pengguna yang terhubung dengan database MySQL dan memiliki fitur CRUD, routing, serta template halaman.
+Berdasarkan Praktikum 10 dan Praktikum 11 yang telah dilaksanakan, dapat disimpulkan bahwa penerapan konsep Object Oriented Programming (OOP) pada PHP membantu menyusun program secara terstruktur melalui penggunaan *class*, *object*, *property*, *method*, *constructor*, *visibility*, dan keyword `$this`. Pemisahan kode ke dalam struktur modular (`class`, `module`, `template`, konfigurasi, dan *routing*) membuat aplikasi lebih rapi, mudah dipelihara, serta memudahkan pengembangan fitur tanpa merombak kerangka utama.
 
+Pada sisi pengelolaan data dan keamanan akses, integrasi MySQL dengan *prepared statement* mendukung operasi CRUD berjalan aman, sementara penambahan fitur autentikasi dan manajemen *session* memperkuat kontrol akses pengguna. Penggunaan `password_hash()` dan `password_verify()` menjaga kredensial agar tidak disimpan dalam bentuk teks biasa, pemanggilan `session_start()` serta `session_regenerate_id(true)` menjaga keberlangsungan dan keamanan sesi setelah login, serta proses logout membersihkan *session* dan *cookie* secara menyeluruh. Selain itu, pemeriksaan autentikasi dan hak akses berbasis *role* di sisi server memastikan rute terproteksi dan halaman khusus *admin* tidak dapat diakses secara sembarangan meskipun menu navigasi disesuaikan.
+.
 ---
 
