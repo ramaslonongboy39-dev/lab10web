@@ -127,6 +127,53 @@ Berikut merupakan dokumentasi proses pembuatan dan hasil aplikasi Praktikum 10.
 ![mahasiswa](<Screenshot 2026-11-30 191551.png>)
 
 
+## J. Pengembangan Praktikum 11 – Autentikasi dan Manajemen Sesi PHP
+
+Pada tahap ini, aplikasi dari Praktikum 10 dilanjutkan dengan menambahkan sistem autentikasi pengguna, manajemen *session*, perlindungan rute, serta pembatasan hak akses berdasarkan *role* di sisi server.
+
+### 1. Perubahan Struktur Folder & File Baru
+
+```text
+lab10_php_oop/
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── img/
+│
+├── class/
+│   ├── Auth.php
+│   ├── Database.php
+│   └── Form.php
+│
+├── module/
+│   ├── admin/
+│   │   └── kelola.php
+│   ├── auth/
+│   │   ├── login.php
+│   │   ├── logout.php
+│   │   ├── profile.php
+│   │   └── register.php
+│   ├── dashboard/
+│   │   └── index.php
+│   └── user/
+│       ├── index.php
+│       ├── tambah.php
+│       ├── ubah.php
+│       └── hapus.php
+│
+├── template/
+│   ├── footer.php
+│   ├── header.php
+│   └── sidebar.php
+│
+├── config.php
+├── index.php
+├── mobil.php
+├── mahasiswa.php
+├── .htaccess
+└── README.md
+
 ## I. Kesimpulan
 
 Berdasarkan Praktikum 10 yang telah dilakukan, dapat dipahami bahwa PHP OOP membantu mengelola program menggunakan class dan object. Selain itu, konsep modularisasi membuat susunan file lebih teratur dan mempermudah pengembangan aplikasi.
