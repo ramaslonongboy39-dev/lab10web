@@ -175,11 +175,59 @@ lab10_php_oop/
 └── README.md
 
 
-## Kesimpulan
+## K. Pengembangan Praktikum 11 – Integrasi API dan Fetch API
 
-Berdasarkan Praktikum 10 dan Praktikum 11 yang telah dilaksanakan, dapat disimpulkan bahwa penerapan konsep Object Oriented Programming (OOP) pada PHP membantu menyusun program secara terstruktur melalui penggunaan *class*, *object*, *property*, *method*, *constructor*, *visibility*, dan keyword `$this`. Pemisahan kode ke dalam struktur modular (`class`, `module`, `template`, konfigurasi, dan *routing*) membuat aplikasi lebih rapi, mudah dipelihara, serta memudahkan pengembangan fitur tanpa merombak kerangka utama.
+Pada tahap ini, aplikasi dikembangkan dengan menambahkan fitur pengambilan dan penampilan data menggunakan API dan Fetch API. Data pengguna diambil dari database melalui endpoint API, kemudian ditampilkan pada halaman website menggunakan JavaScript tanpa harus memuat ulang seluruh halaman.
 
-Pada sisi pengelolaan data dan keamanan akses, integrasi MySQL dengan *prepared statement* mendukung operasi CRUD berjalan aman, sementara penambahan fitur autentikasi dan manajemen *session* memperkuat kontrol akses pengguna. Penggunaan `password_hash()` dan `password_verify()` menjaga kredensial agar tidak disimpan dalam bentuk teks biasa, pemanggilan `session_start()` serta `session_regenerate_id(true)` menjaga keberlangsungan dan keamanan sesi setelah login, serta proses logout membersihkan *session* dan *cookie* secara menyeluruh. Selain itu, pemeriksaan autentikasi dan hak akses berbasis *role* di sisi server memastikan rute terproteksi dan halaman khusus *admin* tidak dapat diakses secara sembarangan meskipun menu navigasi disesuaikan.
+### 1. Penambahan Struktur Folder dan File
+
+```text
+lab10_php_oop/
+│
+├── api/
+│   └── artikel.php
+│
+├── assets/
+│   └── js/
+│       └── artikel-api.js
+│
+├── module/
+│   └── artikel/
+│       └── api-demo.php
+```
+
+### 2. Fitur API
+
+1. **Endpoint API:** Mengambil data pengguna dari database.
+2. **Format JSON:** Mengirimkan data dalam format JSON.
+3. **Fetch API:** Mengirim permintaan data ke server menggunakan JavaScript.
+4. **Asynchronous:** Mengambil data tanpa memuat ulang seluruh halaman.
+5. **Pemeriksaan Respons:** Memeriksa status respons menggunakan `response.ok`.
+6. **Parsing JSON:** Mengubah respons JSON menjadi objek JavaScript menggunakan `response.json()`.
+7. **Menampilkan Data:** Melakukan iterasi pada data dan menampilkan nama, email, serta role pengguna ke halaman HTML.
+8. **Penanganan Error:** Menampilkan pesan apabila proses pengambilan data mengalami kegagalan.
+
+### 3. Pengujian API
+
+Endpoint API dapat dibuka melalui browser:
+
+```text
+http://localhost/lab10_php_oop/api/artikel.php
+```
+
+Halaman demonstrasi API dapat diakses melalui:
+
+```text
+http://localhost/lab10_php_oop/index.php?page=api-demo
+```
+
+### Kesimpulan
+
+Berdasarkan Praktikum 10 dan Praktikum 11 yang telah dilaksanakan, dapat disimpulkan bahwa penggunaan konsep Object Oriented Programming (OOP) pada PHP membantu membuat program lebih terstruktur melalui penerapan class, object, property, method, constructor, visibility, dan keyword `$this`. Penerapan framework modular juga membantu memisahkan kode berdasarkan fungsinya sehingga aplikasi lebih mudah dikelola dan dikembangkan.
+
+Selain itu, penerapan autentikasi dan manajemen session membantu mengatur proses login, logout, serta pembatasan hak akses pengguna berdasarkan role. Penggunaan database MySQL dan operasi CRUD memungkinkan pengelolaan data pengguna, mulai dari menampilkan, menambahkan, mengubah, hingga menghapus data.
+
+Pada pengembangan selanjutnya, penggunaan API dan Fetch API memungkinkan aplikasi mengambil data dari server dalam format JSON dan menampilkannya menggunakan JavaScript secara asynchronous tanpa perlu memuat ulang seluruh halaman. Dengan demikian, praktikum ini memberikan pemahaman mengenai pengembangan aplikasi web menggunakan PHP OOP, sistem modular, autentikasi, database, serta integrasi API.
 .
 ---
 
